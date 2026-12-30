@@ -132,7 +132,9 @@ Route::post('/turmite/ipn', [TurmiteController::class, 'ipn'])->withoutMiddlewar
 ```
 
 The controller, `app/Http/Controllers/TurmiteController.php`. The `orders` table has the columns `total`, `currency`,
-`turmite_invoice_id`, `turmite_payment_id` and `paid_at`.
+`turmite_invoice_id`, `turmite_payment_id` and `paid_at`. The example keeps the last
+invoice of an order. A customer who starts a payment two times can still pay the first invoice, so if your shop allows that,
+save each invoice ID of the order.
 
 ```php
 namespace App\Http\Controllers;
