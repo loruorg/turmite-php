@@ -1,0 +1,3 @@
+services:
+  Turmite\TurmiteClient:
+    arguments: ['%env(TURMITE_URL)%', '%env(TURMITE_API_KEY)%']

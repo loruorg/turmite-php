@@ -1,0 +1,47 @@
+{
+  "name": "turmite/sdk",
+  "description": "PHP client for Turmite, the self-hosted crypto payment gateway: invoices, payments, payouts and webhook verification for Bitcoin, Monero, USDT, USDC and more",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["turmite", "crypto-payments", "payment-gateway", "bitcoin", "monero", "usdt", "usdc", "webhook", "laravel", "symfony"],
+  "homepage": "https://turmite.com/docs/php/",
+  "authors": [
+    { "name": "Turmite", "email": "contact@turmite.com", "homepage": "https://turmite.com" }
+  ],
+  "support": {
+    "email": "contact@turmite.com",
+    "issues": "https://github.com/loruorg/turmite-php/issues",
+    "source": "https://github.com/loruorg/turmite-php",
+    "docs": "https://turmite.com/docs/php/"
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.95",
+    "guzzlehttp/guzzle": "^7.9",
+    "phpstan/phpstan": "^2.1",
+    "phpstan/phpstan-phpunit": "^2.0",
+    "phpunit/phpunit": "^10.5 || ^11.5 || ^12.5 || ^13.0"
+  },
+  "suggest": {
+    "psr/http-client-implementation": "To send requests through your own HTTP client with Psr18Transport",
+    "psr/http-factory-implementation": "Needed with a PSR-18 client"
+  },
+  "autoload": {
+    "psr-4": { "Turmite\\": "src/" }
+  },
+  "autoload-dev": {
+    "psr-4": { "Turmite\\Tests\\": "tests/" }
+  },
+  "scripts": {
+    "lint": "php-cs-fixer check --diff",
+    "analyse": "phpstan analyse --memory-limit=1G",
+    "test": "phpunit --testsuite unit"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
