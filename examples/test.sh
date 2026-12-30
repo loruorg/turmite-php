@@ -52,7 +52,7 @@ symfony)
   export DATABASE_URL="sqlite:///$database" APP_ENV=dev APP_SECRET=example
   "${composer[@]}" create-project symfony/skeleton "$app"
   "${composer[@]}" --working-dir="$app" config extra.symfony.allow-contrib false
-  require_sdk symfony/monolog-bundle doctrine/doctrine-bundle
+  require_sdk symfony/monolog-bundle symfony/orm-pack
   mkdir -p "$app/src/Controller"
   cp "$sdk/examples/symfony/src/Controller/TurmiteController.php" "$app/src/Controller/"
   mkdir -p "$app/config/services"
