@@ -68,10 +68,11 @@ esac
 php -S "127.0.0.1:$((port + 1))" "$sdk/examples/server.php" 2>"$dir/server.log" &
 router=$public/index.php
 [ -f "$router" ] || router=
-php -S "127.0.0.1:$port" -t "$public" $router 2>"$dir/app.log" &
+# The php.ini of many systems leaves environment variables out of $_ENV, and Symfony reads them there.
+php -d variables_order=EGPCS -S "127.0.0.1:$port" -t "$public" $router 2>"$dir/app.log" &
 for _ in $(seq 50); do curl -s -o /dev/null "http://127.0.0.1:$port/" && break; sleep 0.1; done
 
 if ! php "$sdk/examples/check.php" "http://127.0.0.1:$port" "$pay" "$ipn" $database; then
-  tail -30 "$dir/app.log" "$dir/server.log" >&2
+  tail -n 30 "$dir/app.log" "$dir/server.log" >&2
   exit 1
 fi
