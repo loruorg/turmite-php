@@ -10,8 +10,8 @@
   ],
   "support": {
     "email": "contact@turmite.com",
-    "issues": "https://github.com/loruorg/turmite-php/issues",
-    "source": "https://github.com/loruorg/turmite-php",
+    "issues": "https://github.com/turmitehq/turmite-php/issues",
+    "source": "https://github.com/turmitehq/turmite-php",
     "docs": "https://turmite.com/docs/php/"
   },
   "require": {

@@ -1,6 +1,6 @@
 # turmite/sdk
 
-PHP client for the merchant API of a Turmite server (https://github.com/loruorg/turmite), and webhook verification.
+PHP client for the merchant API of a Turmite server (https://github.com/turmitehq/turmite), and webhook verification.
 It is the Composer package `turmite/sdk`. The Magento and Shopware plugins of Turmite use it.
 
 - `src/TurmiteClient.php`: one method for each endpoint. The scope is that of the TypeScript SDK (`sdk/typescript` in the

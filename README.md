@@ -4,7 +4,7 @@ PHP client for [Turmite](https://turmite.com), a free crypto payment gateway tha
 invoices, payments and payouts through the merchant API, and it verifies webhooks.
 
 Docs: [PHP SDK](https://turmite.com/docs/php/), [merchant API](https://turmite.com/docs/merchant-api/),
-[webhooks](https://turmite.com/docs/webhooks/). The server: [loruorg/turmite](https://github.com/loruorg/turmite).
+[webhooks](https://turmite.com/docs/webhooks/). The server: [turmitehq/turmite](https://github.com/turmitehq/turmite).
 
 ## Requirements
 
